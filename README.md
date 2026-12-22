@@ -3,20 +3,13 @@
 
 - 🔭 I’m currently working on my **freelance projects and my degree in physics**
 
-- 🌱 I’m currently learning **MySQL, OCL, Python**
+- 🌱 I’m currently learning **Python**
 
-- 👯 I’m looking to collaborate on **front-end and back-end projects and or a stable job**
+- 👯 I’m looking to collaborate on **front-end and back-end projects and / or a stable job**
 
 - 📫 How to reach me: **franciscocarvajal360@gmail.com**
 
-- ⚡ What I like to do: **I like so much reading, gym 🏋️ and skateboarding...and coding of course**
-
-<h3 align="center">Connect with me:</h3>
-<div align="center">
-
-[![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-carvajal-villegas/)
-  
-</div>
+- ⚡ What I like to do: **I like so much physics, gym, skateboarding...and coding of course**
 
 <h3 align="center">Languages and Tools:</h3>
 
