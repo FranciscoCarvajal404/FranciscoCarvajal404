@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Francisco <img height="40" src="https://emoji.gg/assets/emoji/7333-parrotdance.gif"></h1>
-<h3 align="center">A passionate front-end developer (and an amateur designer) from Mexico</h3>
+<h3 align="center">A passionate physicist and front-end developer (and an amateur designer) from Mexico</h3>
 
 - 🔭 I’m currently working on my **freelance projects and my degree in physics**
 
-- 🌱 I’m currently learning **Python**
+- 🌱 I’m currently learning **data science**
 
-- 👯 I’m looking to collaborate on **front-end and back-end projects and / or a stable job**
+- 👯 I’m looking to collaborate on **front-end and scientific projects**
 
 - 📫 How to reach me: **franciscocarvajal360@gmail.com**
 
